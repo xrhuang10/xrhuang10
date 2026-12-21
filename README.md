@@ -2,6 +2,10 @@
   <img src="https://media.tenor.com/U-98P7toHeEAAAAd/snoopy-erm-actually.gif" alt="Snoopy at a podium" width="100%" />
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=xrhuang10&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat" alt="Profile views" />
+</p>
+
 ## hi
 I'm Xirui. I study Systems Design Engineering at Waterloo (AI / intelligent systems stream). I like building AI.
 
