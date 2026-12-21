@@ -4,6 +4,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=xrhuang10&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/stars/xrhuang10?style=flat&amp;label=Total%20stars&amp;color=0e75b6" alt="Total stars" />
 </p>
 
 ## hi
